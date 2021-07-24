@@ -3,14 +3,14 @@ ConsoleMailer help manual page
 @Usage: java -jar ConsoleMailer.jar [optional parameters] -host <host> -port <port> -user <user> -password <password> -from <from-address> -subject <subject> -to <to-address>@
 @Example: java -jar ConsoleMailer.jar -host <hostname>:<port> -starttls -user "<username>" -password "<password>" -from sender_at_example.com -to receiver_at_example.com -subject "Subject" -html "HtmlBody"@
 
-Mandatory parameters
-  -h, -host <hostname[:port]>:             Hostname of the smtp server, optionally with port
-  -port <port>:                            Port, if not included in hostname
-  -u, -user "<username>":                  Username for authentification to the smtp server
-  -p, -password "<password>":              Password for authentification to the smtp server
-  -from "<email>":                         Email address of the sender of this email
-  -s, -subject "<subject>":                Subject of this email
-  -to "<emailList>":                       Receiver email address of this email. Is not mandatory if one of -cc or -bcc is used
+@Mandatory parameters@
+@  -h, -host <hostname[:port]>:             Hostname of the smtp server, optionally with port@
+@  -port <port>:                            Port, if not included in hostname@
+@  -u, -user "<username>":                  Username for authentification to the smtp server@
+@  -p, -password "<password>":              Password for authentification to the smtp server@
+@  -from "<email>":                         Email address of the sender of this email@
+@  -s, -subject "<subject>":                Subject of this email@
+@  -to "<emailList>":                       Receiver email address of this email. Is not mandatory if one of -cc or -bcc is used@
 
 Optional parameters
   -cfg "<filePath>":                       Using a text file including any preconfigured parameters            
