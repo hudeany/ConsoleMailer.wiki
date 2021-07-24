@@ -1,5 +1,5 @@
 ConsoleMailer help manual page
-
+@
 Usage: java -jar ConsoleMailer.jar [optional parameters] -host <host> -port <port> -user <user> -password <password> -from <from-address> -subject <subject> -to <to-address>
 Example: java -jar ConsoleMailer.jar -host <hostname>:<port> -starttls -user "<username>" -password "<password>" -from sender@example.com -to receiver@example.com -subject "Subject" -html "HtmlBody"
 
@@ -64,4 +64,4 @@ Global standalone parameters
   help:                                    Show this help manual
   version:                                 Show current local version of this tool
   update [<username> [<password>]]:        Check for online update and ask, whether an available update shell be installed.
-
+@
